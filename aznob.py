@@ -43,7 +43,7 @@ def pick_engine(h):
     if h["gpu"] and h["ram_gb"] >= 16: return "big"
     if h["ram_gb"] >= 8: return "mid"
     return "tiny"
-  class Memory:
+class Memory:
     def __init__(self, db=DB):
         self.db = db
         c = sqlite3.connect(db)
